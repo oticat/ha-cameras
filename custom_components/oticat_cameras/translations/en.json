@@ -10,7 +10,7 @@
           "name": "Name"
         },
         "data_description": {
-          "url": "For example https://relay-cr-0123456789ab.oti.cat.",
+          "url": "The relay's address, exactly as the cameras page shows it for that relay.",
           "token": "The relay's viewer token. It is what the cameras page uses too, and it can be replaced here when a relay is re-created.",
           "name": "What this relay is called in Home Assistant. Defaults to its hostname."
         }

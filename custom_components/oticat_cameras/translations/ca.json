@@ -10,7 +10,7 @@
           "name": "Nom"
         },
         "data_description": {
-          "url": "Per exemple https://relay-cr-0123456789ab.oti.cat.",
+          "url": "L'adreça del relé, tal com la pàgina de càmeres la mostra per a aquell relé.",
           "token": "El testimoni de visualització del relé. És el mateix que fa servir la pàgina de càmeres, i es pot canviar aquí quan es torna a crear un relé.",
           "name": "Com es diu aquest relé a Home Assistant. Per defecte, el seu nom d'amfitrió."
         }
