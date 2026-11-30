@@ -1,0 +1,117 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Oticat Cameras",
+        "description": "Connects to one camera relay. The address and the token are on dom.oti.cat, in Cameras.",
+        "data": {
+          "url": "Relay URL",
+          "token": "Relay token",
+          "name": "Name"
+        },
+        "data_description": {
+          "url": "For example https://relay-cr-0123456789ab.oti.cat.",
+          "token": "The relay's viewer token. It is what the cameras page uses too, and it can be replaced here when a relay is re-created.",
+          "name": "What this relay is called in Home Assistant. Defaults to its hostname."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Oticat Cameras",
+        "description": "{url} refused the token. Paste a new one to keep the cameras in Home Assistant.",
+        "data": {
+          "token": "Relay token"
+        }
+      },
+      "reconfigure": {
+        "title": "Oticat Cameras",
+        "description": "Point this entry at another relay, or replace its token.",
+        "data": {
+          "url": "Relay URL",
+          "token": "Relay token",
+          "name": "Name"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The relay rejected the token.",
+      "cannot_connect": "Could not reach the relay.",
+      "invalid_relay": "That address answered, but it is not a camera relay."
+    },
+    "abort": {
+      "already_configured": "That relay is already set up.",
+      "reauth_successful": "The token was updated.",
+      "reconfigure_successful": "The relay settings were updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Oticat Cameras",
+        "data": {
+          "scan_interval": "Poll interval",
+          "pictures": "Camera pictures"
+        },
+        "data_description": {
+          "scan_interval": "How often the relay is asked for its cameras and its resource use. Motion is detected on the relay; this is only how quickly Home Assistant notices.",
+          "pictures": "Draw a still picture for each camera. It costs the relay one frame extraction per visible card, cached for 15 seconds. Live video is always on dom.oti.cat/cameras."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cpu": {
+        "name": "CPU"
+      },
+      "memory": {
+        "name": "Memory"
+      },
+      "memory_used": {
+        "name": "Memory used"
+      },
+      "throughput": {
+        "name": "Throughput allocated"
+      },
+      "throughput_percent": {
+        "name": "Throughput used"
+      },
+      "uptime": {
+        "name": "Uptime"
+      },
+      "last_clip": {
+        "name": "Last clip"
+      },
+      "camera_throughput": {
+        "name": "Throughput allocated"
+      },
+      "retention": {
+        "name": "Clip retention"
+      },
+      "motion_mode": {
+        "name": "Motion source"
+      },
+      "model": {
+        "name": "Model"
+      },
+      "last_error": {
+        "name": "Last error"
+      }
+    },
+    "binary_sensor": {
+      "motion": {
+        "name": "Motion"
+      },
+      "recording": {
+        "name": "Recording"
+      },
+      "over_capacity": {
+        "name": "Over capacity"
+      }
+    },
+    "button": {
+      "open_cameras": {
+        "name": "Open cameras"
+      }
+    }
+  }
+}

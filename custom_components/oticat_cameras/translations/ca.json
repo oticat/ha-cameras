@@ -1,0 +1,117 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Oticat Cameras",
+        "description": "Es connecta a un relé de càmeres. L'adreça i el testimoni són a dom.oti.cat, a Càmeres.",
+        "data": {
+          "url": "Adreça del relé",
+          "token": "Testimoni del relé",
+          "name": "Nom"
+        },
+        "data_description": {
+          "url": "Per exemple https://relay-cr-0123456789ab.oti.cat.",
+          "token": "El testimoni de visualització del relé. És el mateix que fa servir la pàgina de càmeres, i es pot canviar aquí quan es torna a crear un relé.",
+          "name": "Com es diu aquest relé a Home Assistant. Per defecte, el seu nom d'amfitrió."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Oticat Cameras",
+        "description": "{url} ha rebutjat el testimoni. Enganxa'n un de nou per mantenir les càmeres a Home Assistant.",
+        "data": {
+          "token": "Testimoni del relé"
+        }
+      },
+      "reconfigure": {
+        "title": "Oticat Cameras",
+        "description": "Apunta aquesta entrada a un altre relé, o canvia'n el testimoni.",
+        "data": {
+          "url": "Adreça del relé",
+          "token": "Testimoni del relé",
+          "name": "Nom"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "El relé ha rebutjat el testimoni.",
+      "cannot_connect": "No s'ha pogut arribar al relé.",
+      "invalid_relay": "Aquesta adreça respon, però no és un relé de càmeres."
+    },
+    "abort": {
+      "already_configured": "Aquest relé ja està configurat.",
+      "reauth_successful": "S'ha actualitzat el testimoni.",
+      "reconfigure_successful": "S'ha actualitzat la configuració del relé."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Oticat Cameras",
+        "data": {
+          "scan_interval": "Interval de consulta",
+          "pictures": "Imatges de les càmeres"
+        },
+        "data_description": {
+          "scan_interval": "Cada quant es demana al relé la llista de càmeres i el consum de recursos. El moviment es detecta al relé; això només és cada quant se n'assabenta Home Assistant.",
+          "pictures": "Dibuixa una imatge fixa de cada càmera. Costa al relé una extracció de fotograma per targeta visible, amb 15 segons de memòria cau. El vídeo en directe sempre és a dom.oti.cat/cameras."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cpu": {
+        "name": "CPU"
+      },
+      "memory": {
+        "name": "Memòria"
+      },
+      "memory_used": {
+        "name": "Memòria en ús"
+      },
+      "throughput": {
+        "name": "Amplada assignada"
+      },
+      "throughput_percent": {
+        "name": "Amplada utilitzada"
+      },
+      "uptime": {
+        "name": "Temps en marxa"
+      },
+      "last_clip": {
+        "name": "Últim clip"
+      },
+      "camera_throughput": {
+        "name": "Amplada assignada"
+      },
+      "retention": {
+        "name": "Retenció de clips"
+      },
+      "motion_mode": {
+        "name": "Origen del moviment"
+      },
+      "model": {
+        "name": "Model"
+      },
+      "last_error": {
+        "name": "Últim error"
+      }
+    },
+    "binary_sensor": {
+      "motion": {
+        "name": "Moviment"
+      },
+      "recording": {
+        "name": "Gravant"
+      },
+      "over_capacity": {
+        "name": "Sobrecapacitat"
+      }
+    },
+    "button": {
+      "open_cameras": {
+        "name": "Obre les càmeres"
+      }
+    }
+  }
+}
